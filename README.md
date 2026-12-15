@@ -1,18 +1,22 @@
 # Elton Lima · Desenvolvedor backend
 
-Desenvolvo APIs em TypeScript com Node.js e NestJS. Tenho três anos de experiência com sistemas comerciais, integrando lojas virtuais, ERPs e meios de pagamento. Também trabalho com PHP, PostgreSQL e Oracle.
+Desenvolvo APIs em TypeScript com Node.js, NestJS e PostgreSQL. Tenho três anos de experiência com sistemas comerciais e integrações. Também trabalho com PHP e Oracle.
 
-## O que entreguei na Coletek
+## Junelo · Finanças compartilhadas
+
+Criei o Junelo para acompanhar despesas e calcular acertos entre duas pessoas. A aplicação está no ar e hoje sou seu único usuário. A API é um monólito modular em NestJS, com persistência em PostgreSQL via TypeORM e interface em Next.js.
+
+- **Modelagem com DDD.** No módulo financeiro, `Money` representa valores em centavos e `ResponsibilitySplit` calcula a parte de cada pessoa. O rateio percentual usa aritmética inteira com `BigInt` e distribui os centavos restantes pelo maior resto. Assim, as partes sempre somam o valor original da compra. [Implementação do rateio](https://github.com/limaelton-dev/junelo-api/blob/main/src/modules/finances/domain/shared-expense/responsibility-split.ts)
+- **Transações e idempotência.** O caso de uso grava a despesa e o recibo de idempotência na mesma transação. Se a resposta se perder, o cliente pode repetir a requisição com a mesma chave e recuperar o resultado original sem duplicar o lançamento. [Caso de uso de registro de despesa](https://github.com/limaelton-dev/junelo-api/blob/main/src/modules/finances/application/handlers/record-shared-cash-expense.handler.ts)
+- **Testes de integração.** Uso PostgreSQL real para testar duas requisições concorrentes e a tentativa de lançar uma despesa em um ciclo já encerrado. Os testes verificam o que ficou gravado, inclusive após um rollback. [Testes de persistência](https://github.com/limaelton-dev/junelo-api/blob/main/test/shared-cash-expense-persistence.e2e-spec.ts)
+
+O próximo passo é integrar um agente de IA ao Junelo.
+
+[Repositório da API](https://github.com/limaelton-dev/junelo-api) · [Repositório da aplicação web](https://github.com/limaelton-dev/junelo-web)
+
+## Experiência na Coletek
 
 - **CRM comercial.** Automatizei a distribuição de leads entre as equipes de vendas de Minas Gerais e São Paulo. O CRM recebia cerca de **200 leads por mês**.
-- **E-commerce B2C.** Fui o principal desenvolvedor do MVP da loja. Implementei o checkout com compra sem cadastro e pagamento por Pix ou cartão via Mercado Pago. Integrei o catálogo e os pedidos ao ANYMARKET.
-
-## Projeto em destaque · Junelo
-
-Criei o Junelo para duas pessoas que dividem despesas e precisam saber quanto cada uma pagou e quanto falta acertar.
-
-Na API, tratei dois casos que afetam o saldo de quem usa o sistema. Um rateio de R$ 49,99 em partes iguais resulta em R$ 25,00 para uma pessoa e R$ 24,99 para a outra. Se a conexão cair depois que a API salvar a despesa, o cliente pode reenviar a requisição com a mesma chave de idempotência sem duplicar o lançamento. Os testes de integração verificam os dois comportamentos com PostgreSQL.
-
-[API em NestJS](https://github.com/limaelton-dev/junelo-api) · [Testes de rateio e idempotência](https://github.com/limaelton-dev/junelo-api/blob/main/test/shared-cash-expense-persistence.e2e-spec.ts) · [Interface em Next.js](https://github.com/limaelton-dev/junelo-web)
+- **E-commerce B2C.** Desenvolvi o fluxo de checkout e trabalhei nas integrações com Mercado Pago e ANYMARKET durante a construção da loja. O projeto ficou em desenvolvimento e não chegou a ser publicado.
 
 [LinkedIn](https://www.linkedin.com/in/limaeltondev) · [eltonlima.contato@gmail.com](mailto:eltonlima.contato@gmail.com)
