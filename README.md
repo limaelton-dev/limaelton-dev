@@ -1,32 +1,18 @@
-### Hello World! I'm Elton👋😄
+# Elton Lima · Desenvolvedor backend
 
-- 🌱 I’m currently learning full Javascript and yours frameworks, and love it
-- 📫 How to reach me: eltonlima.contato@gmail.com
+Desenvolvo APIs em TypeScript com Node.js e NestJS. Tenho três anos de experiência com sistemas comerciais, integrando lojas virtuais, ERPs e meios de pagamento. Também trabalho com PHP, PostgreSQL e Oracle.
 
-<div>
-  <a href="https://www.linkedin.com/in/limaeltondev">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=limaelton-dev&show_icons=true&count_private=true&include_all_commits=true&hide=prs,issues,contribs&layout=compact&theme=react&theme=transparent&show_icons=true&bg_color=00000000"/>
+## O que entreguei na Coletek
 
- </div>
- 
- <div style="display: inline_block"><br>
-  <img align="center" alt="Elton-PHP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
-  <img align="center" alt="Elton-mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="Elton-html" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-  <img align="center" alt="Elton-css" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-  <img align="center" alt="Elton-photoshop" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-plain.svg">
+- **CRM comercial.** Automatizei a distribuição de leads entre as equipes de vendas de Minas Gerais e São Paulo. O CRM recebia cerca de **200 leads por mês**.
+- **E-commerce B2C.** Fui o principal desenvolvedor do MVP da loja. Implementei o checkout com compra sem cadastro e pagamento por Pix ou cartão via Mercado Pago. Integrei o catálogo e os pedidos ao ANYMARKET.
 
-  <img align="right" alt="Elton-pic" height="150" style="border-radius:50px;" src="https://avataaars.io/?avatarStyle=Circle&topType=ShortHairShortFlat&accessoriesType=Blank&hairColor=Brown&facialHairType=BeardMedium&facialHairColor=Brown&clotheType=Hoodie&clotheColor=Black&eyeType=Happy&eyebrowType=FlatNatural&mouthType=Smile&skinColor=Light">
-</div>
+## Projeto em destaque · Junelo
 
- ##
- 
-<div> 
-  <a href="https://instagram.com/limaelton_" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto:eltonlima.contato@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/limaeltondev" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
+Criei o Junelo para duas pessoas que dividem despesas e precisam saber quanto cada uma pagou e quanto falta acertar.
 
+Na API, tratei dois casos que afetam o saldo de quem usa o sistema. Um rateio de R$ 49,99 em partes iguais resulta em R$ 25,00 para uma pessoa e R$ 24,99 para a outra. Se a conexão cair depois que a API salvar a despesa, o cliente pode reenviar a requisição com a mesma chave de idempotência sem duplicar o lançamento. Os testes de integração verificam os dois comportamentos com PostgreSQL.
 
+[API em NestJS](https://github.com/limaelton-dev/junelo-api) · [Testes de rateio e idempotência](https://github.com/limaelton-dev/junelo-api/blob/main/test/shared-cash-expense-persistence.e2e-spec.ts) · [Interface em Next.js](https://github.com/limaelton-dev/junelo-web)
 
+[LinkedIn](https://www.linkedin.com/in/limaeltondev) · [eltonlima.contato@gmail.com](mailto:eltonlima.contato@gmail.com)
