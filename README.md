@@ -1,6 +1,6 @@
 # Elton Lima · AI Engineer & Full Stack Developer
 
-Na Coletek, desenvolvo **agentes de IA** e **copilotos com LLMs** em produção para vendas B2B.
+Na Coletek, desenvolvo **agentes de IA** e **copilotos com LLMs** em produção para vendas B2B e B2C.
 
 - Um agente com **LangGraph** prepara rascunhos de pedidos para aprovação humana.
 - Um copiloto de CRM usa **RAG** com busca híbrida no **PostgreSQL** e **pgvector** para responder com base em fontes que o usuário pode conferir.
